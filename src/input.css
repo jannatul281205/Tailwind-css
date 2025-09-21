@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-midnight: #b83a64;
+  --radius-minibox: 10px;
+  --font-dancingScript: "Dancing Script", sans-serif;
+  --font-asimovian: "Asimovian", sans-serif;
+}
